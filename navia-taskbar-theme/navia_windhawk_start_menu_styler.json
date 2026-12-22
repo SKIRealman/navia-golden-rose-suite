@@ -1,0 +1,53 @@
+{
+  "theme": "",
+  "controlStyles[0].target": "Border#AcrylicBorder",
+  "controlStyles[0].styles[0]": "Background:=<ImageBrush Stretch=\"UniformToFill\" ImageSource=\"{{ASSETS_DIR}}\\navia_start_bg.png\" />",
+  "controlStyles[0].styles[1]": "CornerRadius=16",
+  "controlStyles[0].styles[2]": "BorderThickness=1.8",
+  "controlStyles[0].styles[3]": "BorderBrush:=<LinearGradientBrush StartPoint=\"0,0\" EndPoint=\"1,1\"><GradientStop Color=\"#FFFFF0A8\" Offset=\"0.0\" /><GradientStop Color=\"#FFE6B646\" Offset=\"0.5\" /><GradientStop Color=\"#FFB87A1E\" Offset=\"1.0\" /></LinearGradientBrush>",
+
+  "controlStyles[1].target": "Border#AcrylicOverlay",
+  "controlStyles[1].styles[0]": "Visibility=Collapsed",
+
+  "controlStyles[2].target": "StartMenu.StartMenuCompanion#RightCompanion > Grid#CompanionRoot > Border#AcrylicBorder",
+  "controlStyles[2].styles[0]": "Background:=<LinearGradientBrush StartPoint=\"0,0\" EndPoint=\"0,1\"><GradientStop Color=\"#EE332210\" Offset=\"0.0\" /><GradientStop Color=\"#F61A1108\" Offset=\"1.0\" /></LinearGradientBrush>",
+  "controlStyles[2].styles[1]": "CornerRadius=16",
+  "controlStyles[2].styles[2]": "BorderThickness=1.5",
+  "controlStyles[2].styles[3]": "BorderBrush:=<LinearGradientBrush StartPoint=\"0,0\" EndPoint=\"1,1\"><GradientStop Color=\"#FFFFF0A8\" Offset=\"0.0\" /><GradientStop Color=\"#FFE6B646\" Offset=\"0.5\" /><GradientStop Color=\"#FFB87A1E\" Offset=\"1.0\" /></LinearGradientBrush>",
+
+  "controlStyles[3].target": "StartMenu.SearchBoxToggleButton",
+  "controlStyles[3].styles[0]": "Background=#9226180B",
+  "controlStyles[3].styles[1]": "BorderBrush=#BBF2C258",
+  "controlStyles[3].styles[2]": "BorderThickness=1.2",
+  "controlStyles[3].styles[3]": "CornerRadius=18",
+
+  "controlStyles[4].target": "Border#SearchBoxBorder",
+  "controlStyles[4].styles[0]": "Background=#9226180B",
+  "controlStyles[4].styles[1]": "BorderBrush=#BBF2C258",
+  "controlStyles[4].styles[2]": "BorderThickness=1.2",
+  "controlStyles[4].styles[3]": "CornerRadius=18",
+
+  "controlStyles[5].target": "StartMenu.CategoryControl",
+  "controlStyles[5].styles[0]": "Background=#46583A16",
+  "controlStyles[5].styles[1]": "BorderBrush=#74F0C258",
+  "controlStyles[5].styles[2]": "BorderThickness=1",
+  "controlStyles[5].styles[3]": "CornerRadius=12",
+
+  "controlStyles[6].target": "Button > Grid@CommonStates > Border#BackgroundBorder",
+  "controlStyles[6].styles[0]": "CornerRadius=10",
+  "controlStyles[6].styles[1]": "Background@PointerOver=#58F2C454",
+  "controlStyles[6].styles[2]": "BorderBrush@PointerOver=#E8FFE48A",
+  "controlStyles[6].styles[3]": "BorderThickness@PointerOver=1",
+  "controlStyles[6].styles[4]": "Background@Pressed=#74E2AE3E",
+
+  "controlStyles[7].target": "GridViewItem > Grid@CommonStates > Border#BackgroundBorder",
+  "controlStyles[7].styles[0]": "CornerRadius=10",
+  "controlStyles[7].styles[1]": "Background@PointerOver=#58F2C454",
+  "controlStyles[7].styles[2]": "BorderBrush@PointerOver=#E8FFE48A",
+  "controlStyles[7].styles[3]": "BorderThickness@PointerOver=1",
+
+  "controlStyles[8].target": "StartDocked.NavigationPaneView#NavigationPane",
+  "controlStyles[8].styles[0]": "Background=#40201408",
+  "controlStyles[8].styles[1]": "BorderBrush=#66E8B848",
+  "controlStyles[8].styles[2]": "BorderThickness=0,1,0,0"
+}

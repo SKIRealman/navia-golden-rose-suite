@@ -1,0 +1,41 @@
+# Build outputs & local .NET / IDE caches
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+.appdata/
+.dotnet-home/
+.nuget/
+dist/
+dist_uiaccess/
+dist_update/
+dist_suite/
+dist_suite_update/
+
+# Release packaging (uploaded via GitHub Releases)
+Navia Golden Rose Suite (Shareable)/
+Navia-Golden-Rose-Suite-Shareable.zip
+
+# Personal machine backups & local signing keys
+**/backup_*.json
+*.pfx
+*.pvk
+*.cer
+*.key
+*.pem
+*.snk
+
+# Raw prototype sprite assets & one-off prototyping scratch helpers
+navia-gunbrella-cursor/assets/raw/
+navia-gunbrella-cursor/tools/ArmFixer/
+navia-gunbrella-cursor/tools/CanonicalClingBuilder/
+navia-gunbrella-cursor/tools/OneHandPoser/
+navia-gunbrella-cursor/tools/SpriteProcessor/
+
+# OS / temp files
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

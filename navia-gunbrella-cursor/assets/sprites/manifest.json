@@ -1,0 +1,20 @@
+{
+  "gunbrella": {
+    "file": "gunbrella.png",
+    "tipX": 0.036,
+    "tipY": 0.034,
+    "handleGripX": 0.865,
+    "handleGripY": 0.870
+  },
+  "handsOverlayFile": "navia_hands_front.png",
+  "chibiFrames": [
+    { "file": "navia_dangle_01.png", "gripPivotX": 0.499, "gripPivotY": 0.440 },
+    { "file": "navia_dangle_02.png", "gripPivotX": 0.499, "gripPivotY": 0.440 },
+    { "file": "navia_dangle_03.png", "gripPivotX": 0.499, "gripPivotY": 0.440 },
+    { "file": "navia_dangle_04.png", "gripPivotX": 0.499, "gripPivotY": 0.440 },
+    { "file": "navia_dangle_05.png", "gripPivotX": 0.499, "gripPivotY": 0.440 },
+    { "file": "navia_dangle_06.png", "gripPivotX": 0.499, "gripPivotY": 0.440 }
+  ],
+  "baseGunbrellaDrawWidth": 84,
+  "baseChibiDrawHeight": 136
+}

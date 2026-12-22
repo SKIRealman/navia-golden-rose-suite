@@ -1,0 +1,3 @@
+@echo off
+powershell -NoProfile -Command "$procs = Get-Process -Name NaviaGunbrellaCursor -ErrorAction SilentlyContinue; foreach ($p in $procs) { $p.CloseMainWindow() | Out-Null }; Start-Sleep -Milliseconds 500; Get-Process -Name NaviaGunbrellaCursor -ErrorAction SilentlyContinue | Stop-Process -Force; Add-Type -TypeDefinition 'using System; using System.Runtime.InteropServices; public static class C { [DllImport(\"user32.dll\")] public static extern bool SystemParametersInfo(uint a, uint b, IntPtr c, uint d); }'; [C]::SystemParametersInfo(0x0057, 0, [IntPtr]::Zero, 2) | Out-Null"
+echo Navia Gunbrella Cursor stopped and default Windows cursor restored.
